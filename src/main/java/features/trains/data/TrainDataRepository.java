@@ -26,5 +26,5 @@ public class TrainDataRepository implements TrainRepository {
         public void deleteTrains(int id) {
             localDataSource.deleteTrain(id);
         }
-
+        
 }
