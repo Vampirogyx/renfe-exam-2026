@@ -22,5 +22,9 @@ public class TrainDataRepository implements TrainRepository {
         public List<Train> getAllStudents() {
             return localDataSource.getAllTrains();
         }
+        @Override
+        public void deleteTrains(int id) {
+            localDataSource.deleteTrain(id);
+        }
 
 }

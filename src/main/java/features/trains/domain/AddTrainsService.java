@@ -1,9 +1,9 @@
 package features.trains.domain;
 
-public class AddTrainService {
+public class AddTrainsService {
     private final TrainRepository repository;
 
-    public AddTrainService(TrainRepository repository) {
+    public AddTrainsService(TrainRepository repository) {
         this.repository = repository;
     }
 
