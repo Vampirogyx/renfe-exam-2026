@@ -1,4 +1,4 @@
-package edu.iesam.renfe; //cambiar por la ruta correcta
+package features.trains.domain;
 
 public class Train {
     private String id;
