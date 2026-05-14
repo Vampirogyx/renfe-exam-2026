@@ -1,4 +1,6 @@
-package edu.iesam.renfe; //cambiar por la ruta correcta
+package features.trains.data;
+
+import features.trains.domain.Train;
 
 import java.util.ArrayList;
 import java.util.Objects;
